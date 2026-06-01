@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CMake: Debug with Args",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${command:cmake.launchTargetPath}", 
+            "args": ["/home/dark/copycpp/in.txt", "/home/dark/copycpp/out.txt"],
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "cmakeArgs",
+            "type": "promptString",
+            "description": "Enter args:"
+        }
+    ]
+}
